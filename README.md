@@ -45,7 +45,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,712 · **Forks**: 314 · **Open issues**: 507 · **Contributors**: 95
+- **Stars**: 7,712 · **Forks**: 313 · **Open issues**: 507 · **Contributors**: 95
 
 ## Totals (cumulative)
 
@@ -55,12 +55,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 5 | 0 | 25 |
-| 90d | 2026-09-01 | 2 | 0 | 0 | 6 | 1 | 28 |
-| last180d | 2026-06-03 | 5 | 5 | 0 | 9 | 1 | 44 |
-| 360d | 2025-12-05 | 13 | 9 | 0 | 23 | 1 | 111 |
-| last720d | 2024-12-10 | 14 | 12 | 0 | 30 | 1 | 119 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 5 | 0 | 25 |
+| 90d | 2026-09-02 | 1 | 0 | 0 | 6 | 1 | 28 |
+| last180d | 2026-06-04 | 5 | 5 | 0 | 9 | 1 | 44 |
+| 360d | 2025-12-06 | 13 | 9 | 0 | 23 | 1 | 111 |
+| last720d | 2024-12-11 | 14 | 12 | 0 | 30 | 1 | 119 |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for np lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T05:33:43Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T13:29:11Z._
