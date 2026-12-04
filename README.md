@@ -55,20 +55,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-04 | 0 | 0 | 0 | 5 | 0 | 25 |
-| 90d | 2026-09-04 | 1 | 0 | 0 | 6 | 1 | 28 |
-| last180d | 2026-06-06 | 5 | 5 | 0 | 9 | 1 | 44 |
-| 360d | 2025-12-08 | 13 | 9 | 0 | 23 | 1 | 111 |
-| last720d | 2024-12-13 | 14 | 12 | 0 | 30 | 1 | 119 |
-
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/np). **1** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.11.0` | ⚠️ outdated |
+| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 0 | 5 | 0 | 25 |
+| 90d | 2026-09-05 | 1 | 0 | 0 | 6 | 0 | 28 |
+| last180d | 2026-06-07 | 5 | 5 | 0 | 9 | 1 | 44 |
+| 360d | 2025-12-09 | 13 | 9 | 0 | 23 | 1 | 111 |
+| last720d | 2024-12-14 | 14 | 12 | 0 | 30 | 1 | 119 |
 
 ## Improve this data
 
@@ -79,4 +71,4 @@ Install metadata for np lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T23:08:07Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T12:22:13Z._
