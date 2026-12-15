@@ -55,12 +55,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 5 | 0 | 9 |
-| 90d | 2026-09-15 | 0 | 0 | 0 | 5 | 0 | 26 |
-| last180d | 2026-06-17 | 5 | 5 | 0 | 9 | 1 | 44 |
-| 360d | 2025-12-19 | 13 | 9 | 0 | 23 | 1 | 111 |
-| last720d | 2024-12-24 | 14 | 12 | 0 | 30 | 1 | 119 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 5 | 0 | 9 |
+| 90d | 2026-09-16 | 0 | 0 | 0 | 5 | 0 | 26 |
+| last180d | 2026-06-18 | 5 | 5 | 0 | 9 | 1 | 44 |
+| 360d | 2025-12-20 | 13 | 9 | 0 | 23 | 1 | 111 |
+| last720d | 2024-12-25 | 14 | 12 | 0 | 30 | 1 | 119 |
 
 ## Distribution status
 
@@ -79,4 +79,4 @@ Install metadata for np lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T11:52:37Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T17:56:53Z._
