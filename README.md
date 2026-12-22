@@ -45,22 +45,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,710 · **Forks**: 313 · **Open issues**: 508 · **Contributors**: 95
+- **Stars**: 7,710 · **Forks**: 313 · **Open issues**: 509 · **Contributors**: 95
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 218 · **Open PRs**: 0 · **Closed issues**: 505 · **Open issues**: 3 · **Commits**: 526
+- **Releases**: 68 · **Merged PRs**: 218 · **Open PRs**: 0 · **Closed issues**: 505 · **Open issues**: 4 · **Commits**: 526
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 1 | 1 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 0 | 5 | 1 | 26 |
-| last180d | 2026-06-24 | 5 | 5 | 0 | 9 | 2 | 44 |
-| 360d | 2025-12-26 | 13 | 9 | 0 | 23 | 2 | 111 |
-| last720d | 2024-12-31 | 14 | 12 | 0 | 30 | 2 | 119 |
+| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 2 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 2 | 0 |
+| 90d | 2026-09-23 | 0 | 0 | 0 | 5 | 2 | 26 |
+| last180d | 2026-06-25 | 5 | 5 | 0 | 9 | 3 | 44 |
+| 360d | 2025-12-27 | 13 | 9 | 0 | 23 | 3 | 111 |
+| last720d | 2025-01-01 | 14 | 12 | 0 | 30 | 3 | 119 |
 
 ## Improve this data
 
@@ -71,4 +71,4 @@ Install metadata for np lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T03:28:11Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T05:01:55Z._
