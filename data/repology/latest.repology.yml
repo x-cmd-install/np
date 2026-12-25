@@ -87,3 +87,15 @@
     - mail@fabian-affolter.ch
   licenses:
     - AGPL-3.0-only
+- repo: vaur
+  srcname: np
+  binname: np
+  visiblename: np
+  version: 12.1.1
+  origversion: 12.1.1-1
+  status: newest
+  summary: Interactive helper for publishing npm packages
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
